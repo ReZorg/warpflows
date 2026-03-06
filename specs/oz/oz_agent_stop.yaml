@@ -1,0 +1,16 @@
+---
+name: Stop a running Oz agent
+command: oz agent stop {{run_id}}
+tags:
+  - oz
+  - warp
+  - agent
+description: Stops a currently running Oz agent by its run ID.
+arguments:
+  - name: run_id
+    description: The unique ID of the agent run to stop
+    default_value: <run-id>
+source_url: "https://docs.warp.dev/reference/cli/cli"
+author: Warp
+author_url: "https://www.warp.dev"
+shells: []

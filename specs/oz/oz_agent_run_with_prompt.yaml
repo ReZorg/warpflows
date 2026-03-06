@@ -1,0 +1,16 @@
+---
+name: Run an Oz agent locally with a prompt
+command: oz agent run --prompt "{{prompt}}"
+tags:
+  - oz
+  - warp
+  - agent
+description: Starts a new Oz agent run locally using a natural language prompt to describe the task.
+arguments:
+  - name: prompt
+    description: Natural language description of the task for the agent to perform
+    default_value: summarize this directory
+source_url: "https://docs.warp.dev/reference/cli/cli"
+author: Warp
+author_url: "https://www.warp.dev"
+shells: []

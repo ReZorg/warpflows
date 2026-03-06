@@ -1,0 +1,23 @@
+---
+name: Run an Oz agent in the cloud
+command: oz agent run-cloud --environment {{environment_id}} --skill "{{skill}}" --prompt "{{prompt}}"
+tags:
+  - oz
+  - warp
+  - agent
+  - cloud
+description: Starts a new Oz agent run in a cloud environment using a specific skill and a natural language prompt.
+arguments:
+  - name: environment_id
+    description: The ID of the cloud environment to run the agent in
+    default_value: <env-id>
+  - name: skill
+    description: "The skill to use, in the format owner/repo:skill-name"
+    default_value: owner/repo:skill-name
+  - name: prompt
+    description: Natural language description of the task for the agent to perform
+    default_value: describe the task here
+source_url: "https://docs.warp.dev/reference/cli/cli"
+author: Warp
+author_url: "https://www.warp.dev"
+shells: []

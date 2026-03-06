@@ -1,0 +1,16 @@
+---
+name: Get the status of an Oz agent run
+command: oz agent status {{run_id}}
+tags:
+  - oz
+  - warp
+  - agent
+description: Shows the status, progress, and output of a specific agent run identified by its run ID.
+arguments:
+  - name: run_id
+    description: The unique ID of the agent run to inspect
+    default_value: <run-id>
+source_url: "https://docs.warp.dev/reference/cli/cli"
+author: Warp
+author_url: "https://www.warp.dev"
+shells: []

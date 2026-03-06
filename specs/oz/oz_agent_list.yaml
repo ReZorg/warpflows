@@ -1,0 +1,13 @@
+---
+name: List all Oz agent runs
+command: oz agent list
+tags:
+  - oz
+  - warp
+  - agent
+description: Lists all current and recent agent runs, showing their status (running, pending, or completed).
+arguments: []
+source_url: "https://docs.warp.dev/reference/cli/cli"
+author: Warp
+author_url: "https://www.warp.dev"
+shells: []
