@@ -1,0 +1,12 @@
+---
+name: Log in to Oz (Warp)
+command: oz login
+tags:
+  - oz
+  - warp
+description: Authenticates the Oz CLI with your Warp account. Opens a sign-in URL in your browser to complete authentication.
+arguments: []
+source_url: "https://docs.warp.dev/reference/cli/cli"
+author: Warp
+author_url: "https://www.warp.dev"
+shells: []
